@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-11-28T18:38:54.584174Z",
+    "last_updated": "2026-11-29T00:05:41.722976Z",
     "show_name": "Tik Tak Tail",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Tik Tak Tail.",
-    "total_episodes": 113,
+    "total_episodes": 114,
     "episodes": [
         {
             "id": "1sARdYKPDL0",
@@ -31,7 +31,7 @@
             "title": "Tik tak tail Non Stop entertainment",
             "url": "https://www.youtube.com/watch?v=1nIa1cEjxKY",
             "duration": 1684,
-            "view_count": 306772,
+            "view_count": 306776,
             "uploader": "Nature",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/1nIa1cEjxKY/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB1AaAAuADigIMCAAQARhyIF8oRTAP&rs=AOn4CLAtVLrg_4vkCvkIWcLDj8lnKYyQ9w"
@@ -551,7 +551,7 @@
             "title": "Tik Tak Tail | Tak Turns Vegetarian | Funny Cartoon Compilation | Videos For Kids",
             "url": "https://www.youtube.com/watch?v=xw5crXGUbIE",
             "duration": 854,
-            "view_count": 1616,
+            "view_count": 1669,
             "uploader": "WildBrain Action Arena",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/xw5crXGUbIE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPTzpnPGdveqe9LM3gNkuXRb_wRA"
@@ -731,7 +731,7 @@
             "title": "Tik Tak Tail | Tooth Fairy | Cartoon Compilation | Funny Cartoons | WildBrain Kids",
             "url": "https://www.youtube.com/watch?v=rpqZWMnKst8",
             "duration": 851,
-            "view_count": 10051,
+            "view_count": 10060,
             "uploader": "WildBrain Action Arena",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/rpqZWMnKst8/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIF0oSDAP&rs=AOn4CLDyHMOFUtSb4y7zTRqTHKh_lDu2kw"
@@ -1135,6 +1135,16 @@
             "uploader": "WildBrain Action Arena",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/8b6qRmucCxo/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLC1wbkegpYWXNpfKTuAd0qSq6kOWw"
+        },
+        {
+            "id": "u7KYyMV7JxA",
+            "title": "हिंदी Oggy and the Cockroaches 🦋 तितलियां Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=u7KYyMV7JxA",
+            "duration": 2775,
+            "view_count": 7850514,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/tik_tak_tail",
+            "thumbnail": "https://i.ytimg.com/vi/u7KYyMV7JxA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA2DeXOPEhSgdWS5vBRYjVhOzJeqA"
         }
     ]
 }
