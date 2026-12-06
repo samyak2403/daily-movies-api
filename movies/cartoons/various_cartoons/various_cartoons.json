@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-06T00:44:33.402015Z",
+    "last_updated": "2026-12-06T08:19:05.991270Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 41,
+    "total_episodes": 43,
     "episodes": [
         {
             "id": "B8Jr34UL3x8",
@@ -455,6 +455,28 @@
             "uploader": "Oggy Hindi - हिन्दी",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/ssJreob4OAM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA57lsg9ofn4M3sDa-eZFNjFEgPFg",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "vpCabRq8ZSQ",
+            "title": "हैलोवीन की शाम Oggy and the Cockroaches हिंदी Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=vpCabRq8ZSQ",
+            "duration": 3999,
+            "view_count": 991839,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/vpCabRq8ZSQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMNIlEC3-Kr83WCxMu4xMyqw8wmA",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "BqpKm_JIOd0",
+            "title": "साफ-सफाई और अधिक | एपिसोड संकलन | Bas Karo Henry | Hindi Cartoons",
+            "url": "https://www.youtube.com/watch?v=BqpKm_JIOd0",
+            "duration": 2628,
+            "view_count": 2650966,
+            "uploader": "Bas Karo Henry",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/BqpKm_JIOd0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByY3Q7ehvwPmTazZD9WhA6oW0oBg",
             "show_name": "Various Cartoons"
         }
     ]
