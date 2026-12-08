@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-06T17:16:29.331001Z",
+    "last_updated": "2026-12-08T05:06:27.689796Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 43,
+    "total_episodes": 44,
     "episodes": [
         {
             "id": "B8Jr34UL3x8",
@@ -477,6 +477,17 @@
             "uploader": "Bas Karo Henry",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/BqpKm_JIOd0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByY3Q7ehvwPmTazZD9WhA6oW0oBg",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "4qq9WhaUods",
+            "title": "हेनरी ने भोजन पकाया और अधिक | एपिसोड संकलन | Bas Karo Henry | Hindi Cartoons",
+            "url": "https://www.youtube.com/watch?v=4qq9WhaUods",
+            "duration": 2665,
+            "view_count": 1340901,
+            "uploader": "Bas Karo Henry",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/4qq9WhaUods/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBT7vIb5JRCSGMgCs3Oh2wEiCIHg",
             "show_name": "Various Cartoons"
         }
     ]
