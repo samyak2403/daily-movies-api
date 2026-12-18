@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-15T08:45:10.607597Z",
+    "last_updated": "2026-12-18T09:03:49.308825Z",
     "show_name": "Doraemon   Doraemon",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Doraemon   Doraemon.",
-    "total_episodes": 3,
+    "total_episodes": 4,
     "episodes": [
         {
             "id": "6nd2vdYP_Ag",
@@ -37,6 +37,17 @@
             "uploader": "Neuro Shorts",
             "category": "cartoons/doraemon_doraemon",
             "thumbnail": "https://i.ytimg.com/vi/FjrjA9Y6jf0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjFt_TYBhjg6gQg4KgB&rs=AOn4CLC8PUZPrEFwm-n-q3wV69PPfj95-w",
+            "show_name": "Doraemon    Doraemon"
+        },
+        {
+            "id": "p1JymeI5DVI",
+            "title": "Doraemon Cartoon Full Episode  Doraemon New Episode in Hindi | Funny Doraemon Episode",
+            "url": "https://www.youtube.com/watch?v=p1JymeI5DVI",
+            "duration": 2467,
+            "view_count": 3666,
+            "uploader": "Athar Islamic Tv",
+            "category": "cartoons/doraemon_doraemon",
+            "thumbnail": "https://i.ytimg.com/vi/p1JymeI5DVI/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD64QIycnzuLDNFPvFFvSD6GqCtmg",
             "show_name": "Doraemon    Doraemon"
         }
     ]
