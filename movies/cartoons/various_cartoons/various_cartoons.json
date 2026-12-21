@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-20T23:38:19.626328Z",
+    "last_updated": "2026-12-21T02:42:33.698863Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 46,
+    "total_episodes": 47,
     "episodes": [
         {
             "id": "B8Jr34UL3x8",
@@ -510,6 +510,17 @@
             "uploader": "Sonic Gang",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/KZiNOuBn3BM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMPCdWZnP9rilq9GL-5OXg-DMMbQ",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "FwH-pa8OS9g",
+            "title": "Unexpected Friends Came to Save Christmas!🎄🐻| We Bare Bears Hindi😍| Christmas Special | Kids Cartoon",
+            "url": "https://www.youtube.com/watch?v=FwH-pa8OS9g",
+            "duration": 3583,
+            "view_count": 12086,
+            "uploader": "We Bare Bears Hindi",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/FwH-pa8OS9g/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_g6AArgIigIMCAAQARg8IFgoZTAP&rs=AOn4CLCH1O_-pSo_R939F3i-kyrHA0NKEQ",
             "show_name": "Various Cartoons"
         }
     ]
