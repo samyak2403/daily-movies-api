@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-10-03T15:07:43.805752Z",
+    "last_updated": "2026-12-21T09:48:45.663135Z",
     "show_name": "Doraemon  Episode 2026",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Doraemon  Episode 2026.",
-    "total_episodes": 2,
+    "total_episodes": 3,
     "episodes": [
         {
             "id": "GzzbnRXhQHw",
@@ -26,6 +26,17 @@
             "uploader": "Xenia Helena and Live Episode Channel",
             "category": "cartoons/doraemon_episode_2026",
             "thumbnail": "https://i.ytimg.com/vi/mGBYOQ8Kuv0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqSgr77xYu_GIOY2BTYYLM1dmexw",
+            "show_name": "Doraemon  Episode 2026"
+        },
+        {
+            "id": "wHqBQgp2On8",
+            "title": "Doraemon Latest Episode 2026 |Hindi Dubbed | No Zoom Effect Full Episode Hindi #doraemon",
+            "url": "https://www.youtube.com/watch?v=wHqBQgp2On8",
+            "duration": 3210,
+            "view_count": 340,
+            "uploader": "Sudasweer",
+            "category": "cartoons/doraemon_episode_2026",
+            "thumbnail": "https://i.ytimg.com/vi/wHqBQgp2On8/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAuADigIMCAAQARg5IFsocjAP&rs=AOn4CLCcgdd7-YKx1bdyMwgNde9WO04uIg",
             "show_name": "Doraemon  Episode 2026"
         }
     ]
