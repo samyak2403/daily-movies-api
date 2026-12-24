@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-23T20:48:09.599425Z",
+    "last_updated": "2026-12-24T00:59:14.169745Z",
     "show_name": "Tik Tak Tail",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Tik Tak Tail.",
-    "total_episodes": 117,
+    "total_episodes": 118,
     "episodes": [
         {
             "id": "1sARdYKPDL0",
             "title": "Tik Tak Tail Rabbit Tak Funny Cartoon Compilation",
             "url": "https://www.youtube.com/watch?v=1sARdYKPDL0",
             "duration": 832,
-            "view_count": 783430,
+            "view_count": 783439,
             "uploader": "FHKidsTV - Funny Happy Kids TV",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/1sARdYKPDL0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAM4M_7NIxRiiOJIU-P5LEGig_iQA"
@@ -31,7 +31,7 @@
             "title": "Tik tak tail Non Stop entertainment",
             "url": "https://www.youtube.com/watch?v=1nIa1cEjxKY",
             "duration": 1684,
-            "view_count": 307209,
+            "view_count": 307217,
             "uploader": "Nature",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/1nIa1cEjxKY/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB1AaAAuADigIMCAAQARhyIF8oRTAP&rs=AOn4CLAtVLrg_4vkCvkIWcLDj8lnKYyQ9w"
@@ -1161,10 +1161,10 @@
             "title": "Tik Tak Tail | Separate Ways | Cartoon Compilation | Cartoons for Children | WildBrain Cartoons",
             "url": "https://www.youtube.com/watch?v=npXucdtIhfw",
             "duration": 856,
-            "view_count": 245513,
+            "view_count": 245516,
             "uploader": "WildBrain Kids",
             "category": "cartoons/tik_tak_tail",
-            "thumbnail": "https://i.ytimg.com/vi/npXucdtIhfw/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDJ7vergv3_FHPc-LaZ4Pi8R2hx0A"
+            "thumbnail": "https://i.ytimg.com/vi/npXucdtIhfw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCieG4P9X8yaD0M8kdlJs2UCvn_wQ"
         },
         {
             "id": "M6NCKQr4_fI",
@@ -1175,6 +1175,16 @@
             "uploader": "WildBrain Kids",
             "category": "cartoons/tik_tak_tail",
             "thumbnail": "https://i.ytimg.com/vi/M6NCKQr4_fI/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDjrp-SrHno_fiKybJzMQbcEqYRBw"
+        },
+        {
+            "id": "HWj2aTtbixU",
+            "title": "Tik Tak Tail | Tai Tai Fish | Cartoon Compilation | Funny Cartoons | WildBrain Kids",
+            "url": "https://www.youtube.com/watch?v=HWj2aTtbixU",
+            "duration": 816,
+            "view_count": 5107,
+            "uploader": "WildBrain Action Arena",
+            "category": "cartoons/tik_tak_tail",
+            "thumbnail": "https://i.ytimg.com/vi/HWj2aTtbixU/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhQIGUoYTAP&rs=AOn4CLCuTsAMWwwDrncJnG3rcOq2PSqC7w"
         }
     ]
 }
