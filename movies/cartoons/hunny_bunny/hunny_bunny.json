@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-22T16:00:04.128077Z",
+    "last_updated": "2026-12-29T03:19:03.055301Z",
     "show_name": "Hunny Bunny",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Hunny Bunny.",
-    "total_episodes": 1,
+    "total_episodes": 2,
     "episodes": [
         {
             "id": "eKjMlzpbyJU",
@@ -15,6 +15,17 @@
             "uploader": "Hunny Bunny Fun Express",
             "category": "cartoons/hunny_bunny",
             "thumbnail": "https://i.ytimg.com/vi/eKjMlzpbyJU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAu6jPOM6CNwR0ODLTKdqidY9e6vQ",
+            "show_name": "Hunny Bunny"
+        },
+        {
+            "id": "m9Ot95cCqPc",
+            "title": "Hunny Bunny को खुदाई में हीरों की खदान मिली | Hunny Bunny Jholmaal | New Episode 2026",
+            "url": "https://www.youtube.com/watch?v=m9Ot95cCqPc",
+            "duration": 2595,
+            "view_count": 620636,
+            "uploader": "Hunny Bunny Fun Express",
+            "category": "cartoons/hunny_bunny",
+            "thumbnail": "https://i.ytimg.com/vi/m9Ot95cCqPc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFQqhgo9kDABZqTezC1Q3rpr2PBQ",
             "show_name": "Hunny Bunny"
         }
     ]
